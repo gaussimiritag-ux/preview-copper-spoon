@@ -12,12 +12,10 @@ Each ID resolves at `https://www.pexels.com/photo/<id>/`.
 
 | File | Pexels photo ID |
 | --- | --- |
-| img/hero.jpg | 39022008 |
-| img/room.jpg | 12181619 |
-| img/kitchen.jpg | 36430089 |
+| img/hero-room.jpg | 12181619 |
 | img/dish.jpg | 14930718 |
-| img/bar.jpg | 36107885 |
-| img/table.jpg | 32738698 |
+| img/fish.jpg | 39022008 |
+| img/kitchen.jpg | 36430089 |
 | img/night.jpg | 31071253 |
 
 ## Type
