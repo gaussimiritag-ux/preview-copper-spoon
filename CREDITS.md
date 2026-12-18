@@ -1,28 +1,26 @@
-# The Copper Spoon — demo site
+# The Copper Spoon, demo site
 
-This is a demonstration site for a restaurant that does not exist. The name, address, phone
-number, menu, prices and the pull quote are invented for the demo. Enquiries from the forms
-reach the studio that built the page (guassimimohamed35@gmail.com), not any business.
+A demonstration site for a restaurant that does not exist. The name, address, phone number,
+menu, prices and hours are invented for the demo. Enquiries reach the studio that built the
+page (guassimimohamed35@gmail.com), not any business.
 
 ## Photography
 
-All photographs are used under the [Pexels License](https://www.pexels.com/license/), which
-allows free commercial use without attribution. Sources are listed here for provenance.
-Each ID resolves at `https://www.pexels.com/photo/<id>/`.
+Used under the [Pexels License](https://www.pexels.com/license/), which allows commercial use
+without attribution. Sources are listed for provenance; each ID resolves at
+`https://www.pexels.com/photo/<id>/`.
 
-| File | Pexels photo ID |
-| --- | --- |
-| img/hero-room.jpg | 12181619 |
-| img/dish.jpg | 14930718 |
-| img/fish.jpg | 39022008 |
-| img/kitchen.jpg | 36430089 |
-| img/night.jpg | 31071253 |
+| File | Used for | Pexels photo ID |
+| --- | --- | --- |
+| img/night.jpg | Hero, the dining room | 31071253 |
+| img/dish.jpg | Hand-cut pasta | 14930718 |
+| img/pass.jpg | The pass (cropped from Pexels 36430089) | 36430089 |
 
 ## Type
 
-Two open-licence web fonts, self-hosted in `fonts/` (no third-party requests).
+Two open-licence web fonts, self-hosted in `fonts/`. No third-party requests.
 
 ## Build
 
-Hand-written HTML, CSS and 40 lines of JavaScript. No framework, no tracking, no cookie banner,
+Hand-written HTML, CSS and 25 lines of JavaScript. No framework, no tracking, no cookie banner,
 no external requests.
